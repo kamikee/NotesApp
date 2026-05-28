@@ -1,0 +1,23 @@
+# Visual Studio / .NET Core common ignore patterns
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+debug/
+release/
+*.dll
+*.pdb
+*.log
+
+# Rider / VS Code specific
+.idea/
+.vscode/
+
+# Others
+.DS_Store
+Thumbs.db	
